@@ -24,4 +24,6 @@ require("lazy").setup({
 	require("plugins.autocomplete"),
 	require("plugins.autoformatting"),
 	require("plugins.gitsigns"),
+	require("plugins.indentline"),
+	require("plugins.misc"),
 })
